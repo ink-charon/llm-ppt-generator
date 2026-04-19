@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+uploads/
+output/
+*.pptx
+*.pdf
+.vscode/
+*.log
+.DS_Store
